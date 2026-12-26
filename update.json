@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/aistorys327-maker/Shadow-Cam-/releases/download/v1.0/Shadow.Came.apk",
+  "force": true,
+  "notes": "Initial release of ShadowCam with background recording, Private Vault thumbnails, notification timer toggle, and auto-update support."
+}
